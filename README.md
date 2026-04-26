@@ -66,6 +66,7 @@ Career Connect simplifies the hiring process for employers and empowers job seek
    - Create a `.env` file in the `backend` directory and configure the following:
     ```
     PORT=8000
+    FRONTEND_URL=your_frontend_url
     MONGO_URI=your_mongodb_connection_string
     JWT_SECRET=your_jwt_secret_key
     BREVO_SMTP_HOST=smtp-relay.brevo.com
@@ -82,7 +83,7 @@ Career Connect simplifies the hiring process for employers and empowers job seek
     ```
 4. Start the backend server:
    ```bash
-   npm start
+   npm run dev
    ```
 
 #### Frontend Setup
@@ -95,7 +96,15 @@ Career Connect simplifies the hiring process for employers and empowers job seek
    ```bash
    npm install
    ```
-3. Start the frontend development server:
+
+3. Set up environment variables:
+   - Create a `.env` file in the `frontend` directory and configure the following:
+    ```
+    VITE_API_BASE_URL=your_backend_url
+    MODE=development
+    ```
+
+4. Start the frontend development server:
    ```bash
    npm run dev
    ```
