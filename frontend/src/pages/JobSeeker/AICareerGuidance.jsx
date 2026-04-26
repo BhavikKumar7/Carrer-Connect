@@ -34,11 +34,11 @@ const AICareerGuidance = () => {
     };
 
     const handleAnalyze = async () => {
-        if (!file || loading) return; // 🔥 prevents double click
+        if (!file || loading) return;
 
         try {
             setLoading(true);
-            setResult(null); // optional: clear old result
+            setResult(null);
 
             const formData = new FormData();
             formData.append("resume", file);
@@ -138,7 +138,6 @@ const AICareerGuidance = () => {
 
                     {result && (
                         <div className="mt-8 space-y-4">
-
                             {/* Score */}
                             <div className="p-4 bg-green-100 rounded-lg">
                                 <h2 className="font-semibold text-gray-800">Resume Score</h2>
@@ -162,6 +161,22 @@ const AICareerGuidance = () => {
                                 </div>
                             )}
 
+                            {/* Roles */}
+                            <div className="p-4 bg-yellow-100 rounded-lg">
+                                <h2 className="font-semibold text-gray-800">Recommended Roles</h2>
+
+                                <div className="flex flex-wrap gap-2 mt-2">
+                                    {result.roles?.map((role, i) => (
+                                        <span
+                                            key={i}
+                                            className="px-3 py-1 bg-yellow-300 text-sm rounded-full"
+                                        >
+                                            {role}
+                                        </span>
+                                    ))}
+                                </div>
+                            </div>
+
                             {/* Skill Gaps */}
                             <div className="p-4 bg-red-100 rounded-lg">
                                 <h2 className="font-semibold text-gray-800">Skill Gaps</h2>
@@ -182,22 +197,6 @@ const AICareerGuidance = () => {
                                         <li key={i}>{s}</li>
                                     ))}
                                 </ul>
-                            </div>
-
-                            {/* Roles */}
-                            <div className="p-4 bg-yellow-100 rounded-lg">
-                                <h2 className="font-semibold text-gray-800">Recommended Roles</h2>
-
-                                <div className="flex flex-wrap gap-2 mt-2">
-                                    {result.roles?.map((role, i) => (
-                                        <span
-                                            key={i}
-                                            className="px-3 py-1 bg-yellow-300 text-sm rounded-full"
-                                        >
-                                            {role}
-                                        </span>
-                                    ))}
-                                </div>
                             </div>
 
                         </div>

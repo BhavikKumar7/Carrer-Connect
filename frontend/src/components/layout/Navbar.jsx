@@ -31,11 +31,11 @@ const Navbar = () => {
                 <div className="w-8 h-8 bg-gradient-to-r from-primary to-secondary rounded-lg flex items-center justify-center">
                     <Briefcase className="w-5 h-5 text-white" />
                 </div>
-                <span className="test-lg font-bold text-gray-900">CarrerConnect</span>
+                <span className="text-lg font-bold text-gray-900">Career Connect</span>
                 </Link>
 
                 {/* Auth Buttons */}
-                <div className="flex iyems-center space-x-3">
+                <div className="flex items-center space-x-3">
                     <ThemeSelector />
                     {user && (
                         <button 
@@ -64,7 +64,7 @@ const Navbar = () => {
                         <>
                         <a
                         href="/login"
-                        className="test-gray-600 hover:text-gray-900 transition-colors font-medium px-4 py-2 rounded-lg hover:bg-gray-50"
+                        className="text-gray-600 hover:text-gray-900 transition-colors font-medium px-4 py-2 rounded-lg hover:bg-gray-50"
                         >
                             Login
                         </a>

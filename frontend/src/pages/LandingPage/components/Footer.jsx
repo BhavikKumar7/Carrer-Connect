@@ -14,13 +14,13 @@ const Footer = () => {
                                 <div className="">
                                     <Briefcase className="size-6 text-primary" />
                                 </div>
-                                <h3 className="text-2xl font-bold font-mono bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary tracking-wider">CarrerConnect</h3>
+                                <h3 className="text-2xl font-bold font-mono bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary tracking-wider">Career Connect</h3>
                             </div>
                         </div>
 
                         <p className={`text-sm text-gray-600 max-w-md mx-auto`}>
                             Connecting talented professionals with innovative companies
-                            worldwide. Your carrer success is our mision.
+                            worldwide. Your career success is our mission.
                         </p>
                         {/* Copyright */}
                         <div className="space-y-2">

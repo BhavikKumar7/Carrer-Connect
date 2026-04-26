@@ -106,7 +106,7 @@ const DashboardLayout = ({activeMenu, children}) => {
                         <div className="h-8 w-8 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
                             <Briefcase className="h-5 w-5 text-white" />
                         </div>
-                        <span className="text-gray-900 font-bold text-xl">CarrerConnect</span>
+                        <span className="text-gray-900 font-bold text-xl">Career Connect</span>
                     </Link>
                 ) : (
                     <div className="h-8 w-8 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center">

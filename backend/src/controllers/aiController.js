@@ -74,7 +74,7 @@ Resume:
 ${resumeText}
 `;
 
-    const models = ["gemini-2.5-flash", "gemini-1.5-flash"];
+    const models = ["gemini-3-flash-preview", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"];
     let rawText = null;
 
     for (const modelName of models) {

@@ -144,7 +144,7 @@ const Login = () => {
       >
         <div className="text-center mb-8">
           <h2 className="text-2xl font-bold text-gray-900 mb-2">Welcome Back</h2>
-          <p className="text-gray-600">Sign in to your CarrerConnect account</p>
+          <p className="text-gray-600">Sign in to your Career Connect account</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-6">

@@ -40,7 +40,7 @@ const Hero = () => {
             className="text-xl md:text-xl text-secondary mb-12 max-w-2xl mx-auto leading-relaxed"
           >
             Connect talented professionals with innovative companies.
-            Your next carrer move or perfect candidate is just one click away.
+            Your next career move or perfect candidate is just one click away.
           </motion.p>
 
           {/* CTA button */}
