@@ -21,7 +21,7 @@ const Header = () => {
                     <Link to="/" className="flex items-center gap-2.5">
                         <Briefcase className="size-6 text-primary" />
                         <span className="text-2xl font-bold font-mono bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary tracking-wider">
-                            Career Connect
+                            CareerConnect
                         </span>
                     </Link>
                 </div>

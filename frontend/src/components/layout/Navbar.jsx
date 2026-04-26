@@ -27,11 +27,11 @@ const Navbar = () => {
         <div className="container mx-auto px-4">
             <div className="flex items-center justify-between h-16">
                 {/* Logo*/}
-                <Link to='/find-jobs' className="flex items-center space-x-3">
+                <Link to='/find-jobs' className="flex items-center space-x-3 width-full">
                 <div className="w-8 h-8 bg-gradient-to-r from-primary to-secondary rounded-lg flex items-center justify-center">
                     <Briefcase className="w-5 h-5 text-white" />
                 </div>
-                <span className="text-lg font-bold text-gray-900">Career Connect</span>
+                <span className="text-2xl font-bold font-mono bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary tracking-wider">CareerConnect</span>
                 </Link>
 
                 {/* Auth Buttons */}
